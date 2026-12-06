@@ -1,0 +1,10 @@
+# DISCLAIMER: Component is provided as is and is not provided with any maintenance support or warranty either implied or given, component is not an official salesforce component.
+# Azure Developer CLI (azd): `azd up` provisions infra/ and zip-deploys the app to App Service.
+name: mock-compliance-mcp
+metadata:
+  template: mock-compliance-mcp@1.0.0
+services:
+  api:
+    project: .
+    language: js
+    host: appservice

@@ -1,0 +1,22 @@
+{
+  "name": "mock-compliance-mcp",
+  "version": "1.0.0",
+  "description": "Mock KYC/compliance services (Entity Verification, Adverse Media, PEP, Sanctions, Watch Lists) exposed as an MCP server and a REST API for Salesforce Apex callouts (deployed on Azure App Service).",
+  "disclaimer": "Component is provided as is and is not provided with any maintenance support or warranty either implied or given, component is not an official salesforce component",
+  "type": "module",
+  "main": "src/http.js",
+  "scripts": {
+    "start": "node src/http.js",
+    "start:http": "node src/http.js",
+    "start:stdio": "node src/stdio.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  }
+}
